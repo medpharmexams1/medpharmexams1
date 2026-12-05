@@ -314,3 +314,13 @@ footer {
 footer strong {
   color: #f8fafc;
 }
+/* Header Profile Logo */
+.profile-logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  margin-bottom: 12px;
+}
