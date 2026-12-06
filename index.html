@@ -1,265 +1,472 @@
 <!DOCTYPE html>
 <html lang="en" style="scroll-behavior: smooth;">
 <head>
-    <script async src="https://googletagmanager.com"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedPharm Exam Bank — Integrative Anatomy &amp; Pharmacology</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        /* Smooth scrolling & layout enhancements */
-        html { scroll-behavior: smooth; }
-        .premium-section { background: #0f2747; color: #ffffff; padding: 40px 24px; border-radius: 16px; max-width: 1100px; margin: 48px auto 32px; box-shadow: 0 10px 25px rgba(15, 39, 71, 0.18); }
-        .premium-header { text-align: center; max-width: 680px; margin: 0 auto 30px; }
-        .premium-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
-        .vault-card { background: #ffffff; color: #1e293b; border-radius: 12px; padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between; border-top: 5px solid #0d9488; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); }
-        .vault-card.gold-accent { border-top-color: #f59e0b; background: #fffbeb; }
-        .vault-badge { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.5px; width: fit-content; margin-bottom: 12px; }
-        .badge-teal { background: #ccfbf1; color: #0f766e; }
-        .badge-gold { background: #fde68a; color: #92400e; }
-        .vault-card h3 { color: #0f2747 !important; font-size: 20px; margin: 0 0 10px; }
-        .vault-card p { color: #475569 !important; font-size: 14.5px; line-height: 1.55; margin: 0 0 20px; }
-        .btn-vault-teal, .btn-vault-gold { display: block; text-align: center; font-weight: 700; text-decoration: none; padding: 14px 20px; border-radius: 8px; font-size: 15px; transition: opacity 0.2s ease; }
-        .btn-vault-teal { background: #0d9488; color: #ffffff !important; }
-        .btn-vault-gold { background: #d97706; color: #ffffff !important; }
-        .btn-vault-teal:hover, .btn-vault-gold:hover { opacity: 0.9; }
+  <script async src="https://googletagmanager.com"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedPharm Exam Bank — Integrative Anatomy &amp; Pharmacology</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .top-nav a.btn-premium {
+      background-color: #ca8a04;
+      border-color: #ca8a04;
+      color: #ffffff;
+    }
+    .top-nav a.btn-premium:hover {
+      background-color: #a16207;
+    }
+    /* Premium Vault Section */
+    .premium-section {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 40px 24px;
+      border-radius: 16px;
+      margin: 48px 0 32px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+    }
+    .premium-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 30px;
+    }
+    .premium-header h2 {
+      color: #ffffff !important;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .premium-header p {
+      color: #cbd5e1 !important;
+      font-size: 15px;
+    }
+    .premium-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .vault-card {
+      background: #ffffff;
+      color: #1e293b !important;
+      border-radius: 12px;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 5px solid #0d9488;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .vault-card.gold-accent {
+      border-top-color: #f59e0b;
+      background: #fffbeb;
+    }
+    .vault-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+      width: fit-content;
+      margin-bottom: 12px;
+    }
+    .badge-teal { background: #ccfbf1; color: #0f766e !important; }
+    .badge-gold { background: #fde68a; color: #92400e !important; }
+    .vault-card h3 {
+      color: #0f172a !important;
+      font-size: 19px;
+      margin: 0 0 10px;
+      line-height: 1.35;
+    }
+    .vault-card p {
+      color: #334155 !important;
+      font-size: 14px;
+      line-height: 1.55;
+      margin: 0 0 20px;
+    }
+    .btn-vault-teal, .btn-vault-gold {
+      display: block;
+      text-align: center;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: opacity 0.2s ease;
+    }
+    .btn-vault-teal { background: #0d9488; color: #ffffff !important; }
+    .btn-vault-gold { background: #d97706; color: #ffffff !important; }
+    .btn-vault-teal:hover, .btn-vault-gold:hover { opacity: 0.9; }
 
-        /* Compact Suggestion Strip */
-        .suggestion-bar { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 5px solid #1e56a0; border-radius: 12px; max-width: 1100px; margin: 0 auto 48px; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
-        .suggestion-text h4 { margin: 0 0 4px; color: #0f2747; font-size: 16px; }
-        .suggestion-text p { margin: 0; color: #64748b; font-size: 13.5px; }
-        .suggestion-form { display: flex; flex: 1 1 340px; gap: 8px; }
-        .suggestion-form input { flex: 1; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; color: #1e293b; background: #ffffff; }
-        .suggestion-form button { background: #1e56a0; color: #ffffff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 14px; cursor: pointer; white-space: nowrap; }
-        .suggestion-form button:hover { background: #0f2747; }
+    /* Compact Suggestion Strip */
+    .suggestion-bar {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #1d4ed8;
+      border-radius: 12px;
+      margin: 0 auto 20px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .suggestion-text h4 {
+      margin: 0 0 4px;
+      color: #0f172a !important;
+      font-size: 16px;
+    }
+    .suggestion-text p {
+      margin: 0;
+      color: #475569 !important;
+      font-size: 13.5px;
+    }
+    .suggestion-form {
+      display: flex;
+      flex: 1 1 320px;
+      gap: 8px;
+    }
+    .suggestion-form input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      color: #1e293b;
+      background: #f8fafc;
+    }
+    .suggestion-form button {
+      background: #1d4ed8;
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .suggestion-form button:hover {
+      background: #1e40af;
+    }
 
-        /* Unified Full-Width Footer */
-        .site-footer { background: #0b192c; color: #cbd5e1; text-align: center; padding: 36px 20px; border-top: 3px solid #1e56a0; width: 100%; box-sizing: border-box; }
-        .site-footer .footer-brand { color: #ffffff; font-size: 18px; font-weight: 700; margin-bottom: 6px; }
-        .site-footer .footer-tagline { font-size: 14px; color: #94a3b8; margin-bottom: 16px; }
-        .site-footer .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 16px; }
-        .site-footer .footer-links a { color: #93c5fd; text-decoration: none; font-size: 14px; font-weight: 600; }
-        .site-footer .footer-links a:hover { color: #ffffff; text-decoration: underline; }
-        .site-footer .footer-copy { font-size: 12.5px; color: #64748b; }
-    </style>
+    /* Footer Links */
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 14px 0;
+    }
+    .footer-links a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
 
-<header>
+  <header>
     <img src="logo.jpg" alt="MedPharm Integrative Exam Bank Logo" class="profile-logo">
     <h1>MedPharm Integrative Exam Bank</h1>
     <p class="subtitle">Free 120-Mark Medical School Examination Papers Integrating Systemic Anatomy, Physiology &amp; Pharmacology (Web + Printable PDFs)</p>
     <div class="top-nav">
-        <a href="#neuropharm">NeuroPharm</a>
-        <a href="#cardiopharm">CardioPharm</a>
-        <a href="#genpharm">General Principles &amp; CAM</a>
-        <a href="#chemopharm">Chemotherapy</a>
-        <a href="#suggestions">Suggestions</a>
-        <a class="btn-premium" href="#premium-vault">Premium &darr;</a>
+      <a href="#neuropharm">NeuroPharm</a>
+      <a href="#cardiopharm">CardioPharm</a>
+      <a href="#genpharm">General Principles &amp; CAM</a>
+      <a href="#chemopharm">Chemotherapy</a>
+      <a href="#suggestions">Suggestions</a>
+      <a class="btn-premium" href="#premium-vault">Premium &darr;</a>
     </div>
-</header>
+  </header>
 
-<div class="container">
+  <div class="container">
 
     <!-- MODULE 1: NEUROPHARM -->
     <div id="neuropharm" class="system-header">
-        <h2>Module 1: Nervous System (NeuroPharm)</h2>
-        <span class="system-count">6 Full Papers &bull; 720 Marks</span>
+      <h2>Module 1: Nervous System (NeuroPharm)</h2>
+      <span class="system-count">6 Full Papers &bull; 720 Marks</span>
     </div>
     <div class="exam-grid">
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 1 &bull; 120 Marks</span>
-                <h2>Autonomic Nervous System (ANS)</h2>
-                <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
-                <em>Covers T1–L2, craniosacral outflows, cholinergics, adrenergics &amp; toxidromes.</em></p>
-            </div>
-            <a class="btn-start" href="ans-120mks.html">Start Exam Paper 1 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 1 &bull; 120 Marks</span>
+          <h2>Autonomic Nervous System (ANS)</h2>
+          <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers T1–L2, craniosacral outflows, cholinergics, adrenergics &amp; toxidromes.</em></p>
         </div>
+        <a class="btn-start" href="ans-120mks.html">Start Exam Paper 1 &rarr;</a>
+      </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 2 &bull; 120 Marks</span>
-                <h2>Motor Tracts, Basal Ganglia &amp; CNS Drugs</h2>
-                <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
-                <em>Covers corticospinal tracts, Parkinson's, antiepileptics &amp; NMJ blockers.</em></p>
-            </div>
-            <a class="btn-start" href="motor-cns-120mks.html">Start Exam Paper 2 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 2 &bull; 120 Marks</span>
+          <h2>Motor Tracts, Basal Ganglia &amp; CNS Drugs</h2>
+          <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers corticospinal tracts, Parkinson's, antiepileptics &amp; NMJ blockers.</em></p>
         </div>
+        <a class="btn-start" href="motor-cns-120mks.html">Start Exam Paper 2 &rarr;</a>
+      </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 3 &bull; 120 Marks</span>
-                <h2>Brainstem, Pain &amp; Psychopharmacology</h2>
-                <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
-                <em>Covers spinothalamic tract, opioids, anesthetics, SSRIs &amp; antipsychotics.</em></p>
-            </div>
-            <a class="btn-start" href="brainstem-psych-120mks.html">Start Exam Paper 3 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 3 &bull; 120 Marks</span>
+          <h2>Brainstem, Pain &amp; Psychopharmacology</h2>
+          <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers spinothalamic tract, opioids, anesthetics, SSRIs &amp; antipsychotics.</em></p>
         </div>
+        <a class="btn-start" href="brainstem-psych-120mks.html">Start Exam Paper 3 &rarr;</a>
+      </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 4 &bull; 120 Marks</span>
-                <h2>Cerebrovascular, Meninges, CSF &amp; Dementia</h2>
-                <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
-                <em>Covers Circle of Willis, dural sinuses, ventricles, BBB, stroke, ICP &amp; Alzheimer's drugs.</em></p>
-            </div>
-            <a class="btn-start" href="cerebrovascular-csf-120mks.html">Start Exam Paper 4 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 4 &bull; 120 Marks</span>
+          <h2>Cerebrovascular, Meninges, CSF &amp; Dementia</h2>
+          <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
+          <em>Covers Circle of Willis, dural sinuses, ventricles, BBB, stroke, ICP &amp; Alzheimer's drugs.</em></p>
         </div>
+        <a class="btn-start" href="cerebrovascular-csf-120mks.html">Start Exam Paper 4 &rarr;</a>
+      </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 5 &bull; 120 Marks</span>
-                <h2>Special Senses: Eye, Ear, Vestibular &amp; Olfaction</h2>
-                <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
-                <em>Covers visual pathways, extraocular muscles, cochlea, labyrinth, ototoxicity &amp; ocular drugs.</em></p>
-            </div>
-            <a class="btn-start" href="special-senses-120mks.html">Start Exam Paper 5 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 5 &bull; 120 Marks</span>
+          <h2>Special Senses: Eye, Ear, Vestibular &amp; Olfaction</h2>
+          <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
+          <em>Covers visual pathways, extraocular muscles, cochlea, labyrinth, ototoxicity &amp; ocular drugs.</em></p>
         </div>
+        <a class="btn-start" href="special-senses-120mks.html">Start Exam Paper 5 &rarr;</a>
+      </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 6 &bull; 120 Marks</span>
-                <h2>Hypothalamus, Pituitary, Spinal Tracts &amp; Neuroimmunology</h2>
-                <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
-                <em>Covers hypothalamic nuclei, posterior/anterior pituitary drugs, MS DMTs, GBS &amp; spinal cord lesions.</em></p>
-            </div>
-            <a class="btn-start" href="neuroendo-spinal-120mks.html">Start Exam Paper 6 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 6 &bull; 120 Marks</span>
+          <h2>Hypothalamus, Pituitary, Spinal Tracts &amp; Neuroimmunology</h2>
+          <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
+          <em>Covers hypothalamic nuclei, posterior/anterior pituitary drugs, MS DMTs, GBS &amp; spinal cord lesions.</em></p>
         </div>
+        <a class="btn-start" href="neuroendo-spinal-120mks.html">Start Exam Paper 6 &rarr;</a>
+      </div>
     </div>
 
     <!-- MODULE 2: CARDIOPHARM -->
     <div id="cardiopharm" class="system-header">
-        <h2>Module 2: Cardiovascular System (CardioPharm)</h2>
-        <span class="system-count">3 Full Papers &bull; 360 Marks</span>
+      <h2>Module 2: Cardiovascular System (CardioPharm)</h2>
+      <span class="system-count">3 Full Papers &bull; 360 Marks</span>
     </div>
     <div class="exam-grid">
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 1 &bull; 120 Marks</span>
-                <h2>Cardiac Conduction, Antiarrhythmics &amp; Heart Failure</h2>
-                <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
-                <em>Covers SA/AV nodal anatomy, coronary supply, Vaughan-Williams classes &amp; RAAS drugs.</em></p>
-            </div>
-            <a class="btn-start" href="cardio-conduction-hf-120mks.html">Start CardioPharm Paper 1 &rarr;</a>
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 1 &bull; 120 Marks</span>
+          <h2>Cardiac Conduction, Antiarrhythmics &amp; Heart Failure</h2>
+          <p><strong>Section A:</strong> 40 Integrative MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers SA/AV nodal anatomy, coronary supply, Vaughan-Williams classes &amp; RAAS drugs.</em></p>
+        </div>
+        <a class="btn-start" href="cardio-conduction-hf-120mks.html">Start CardioPharm Paper 1 &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 2 &bull; 120 Marks</span>
+          <h2>Hypertension, Dyslipidemia &amp; Thrombosis</h2>
+          <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
+ <!-- MODULE 3: GENERAL PRINCIPLES & CAM -->
+    <div id="genpharm" class="system-header">
+      <h2>Module 3: General Principles &amp; CAM</h2>
+      <span class="system-count">3 Full Papers &bull; 310 Marks</span>
+    </div>
+    <div class="exam-grid">
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 1 &bull; 110 Marks</span>
+          <h2>Pharmacokinetics (ADME &amp; Dosing Calculations)</h2>
+          <p><strong>Section A:</strong> 50 Integrated MCQs (50 Mks)<br>
+          <strong>Section B:</strong> 6 Calculation &amp; Mechanism Essays (60 Mks)<br>
+          <em>Covers bioavailability, Vd, clearance, half-life, CYP450 &amp; loading/maintenance doses.</em></p>
+        </div>
+        <a class="btn-start" href="pharmacokinetics-110mks.html">Start PK Paper (110 Mks) &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 2 &bull; 110 Marks</span>
+          <h2>Pharmacodynamics &amp; Receptor Signaling</h2>
+          <p><strong>Section A:</strong> 50 Integrated MCQs (50 Mks)<br>
+          <strong>Section B:</strong> 6 Quantitative &amp; Clinical Essays (60 Mks)<br>
+          <em>Covers GPCRs, dose-response curves, potency vs. efficacy, antagonism &amp; therapeutic index.</em></p>
+        </div>
+        <a class="btn-start" href="pharmacodynamics-110mks.html">Start PD Paper (110 Mks) &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 3 &bull; 90 Marks</span>
+          <h2>Complementary &amp; Alternative Medicine (CAM)</h2>
+          <p><strong>Section A:</strong> 30 Integrated MCQs (30 Mks)<br>
+          <strong>Section B:</strong> 6 Clinical &amp; Herb-Drug Essays (60 Mks)<br>
+          <em>Covers St. John's wort, ginkgo, ginseng, garlic, echinacea &amp; CYP450 interactions.</em></p>
+        </div>
+        <a class="btn-start" href="cam-90mks.html">Start CAM Paper (90 Mks) &rarr;</a>
+      </div>
+    </div>
+
+    <!-- MODULE 4: CHEMOTHERAPY -->
+    <div id="chemopharm" class="system-header">
+      <h2>Module 4: Chemotherapy &amp; Infectious Diseases</h2>
+      <span class="system-count">5 Full Papers &bull; 600 Marks</span>
+    </div>
+    <div class="exam-grid">
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 1 &bull; 120 Marks</span>
+          <h2>Antibacterial Agents &amp; Resistance Mechanisms</h2>
+          <p><strong>Section A:</strong> 40 Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers beta-lactams, glycopeptides, protein synthesis inhibitors, fluoroquinolones &amp; anti-TB regimens.</em></p>
+        </div>
+        <a class="btn-start" href="chemo-antibacterials-120mks.html">Start Chemo Paper 1 &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 2 &bull; 120 Marks</span>
+          <h2>Antineoplastic &amp; Immunomodulatory Chemotherapy</h2>
+          <p><strong>Section A:</strong> 40 Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers cell-cycle specific drugs, alkylating agents, targeted biologics &amp; rescue therapies.</em></p>
+        </div>
+        <a class="btn-start" href="chemo-antineoplastics-120mks.html">Start Chemo Paper 2 &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 3 &bull; 120 Marks</span>
+          <h2>Antiviral &amp; Antiretroviral Pharmacology</h2>
+          <p><strong>Section A:</strong> 40 Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers HIV HAART classes, herpesviruses, influenza, viral hepatitis &amp; resistance mutations.</em></p>
+        </div>
+        <a class="btn-start" href="chemo-antivirals-120mks.html">Start Chemo Paper 3 &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 4 &bull; 120 Marks</span>
+          <h2>Antifungal Pharmacology &amp; Systemic Mycoses</h2>
+          <p><strong>Section A:</strong> 40 Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers polyenes, azoles, echinocandins, flucytosine &amp; invasive fungal infections.</em></p>
+        </div>
+        <a class="btn-start" href="chemo-antifungals-120mks.html">Start Chemo Paper 4 &rarr;</a>
+      </div>
+
+      <div class="exam-card">
+        <div>
+          <span class="paper-tag">Paper 5 &bull; 120 Marks</span>
+          <h2>Antiprotozoal &amp; Anthelmintic Pharmacology</h2>
+          <p><strong>Section A:</strong> 40 Integrated MCQs (40 Mks)<br>
+          <strong>Section B:</strong> 8 Clinical Essays (80 Mks)<br>
+          <em>Covers antimalarials, amoebicides, trypanocides, nematodes, cestodes &amp; trematodes.</em></p>
+        </div>
+        <a class="btn-start" href="chemo-antiparasitics-120mks.html">Start Chemo Paper 5 &rarr;</a>
+      </div>
+    </div>
+
+    <!-- PREMIUM VAULT -->
+    <section id="premium-vault" class="premium-section">
+      <div class="premium-header">
+        <h2>Premium Study Resources</h2>
+        <p>Accelerate Your Exam Preparation — Download the complete A–Z High-Yield Drug Dictionary or book personalized 1-on-1 medical exam coaching and custom practice papers.</p>
+      </div>
+      <div class="premium-grid">
+        <div class="vault-card">
+          <div>
+            <span class="vault-badge badge-teal">Instant PDF Download &bull; Selar</span>
+            <h3>High-Yield Pharmacology Master Reference (A–Z)</h3>
+            <p>All heavily tested A–Z drugs condensed into a clean, printable landscape reference—covering Drug Class, Mechanism of Action, Clinical Indications, Side Effects, Contraindications, Antidotes &amp; Exam Pearls.</p>
+          </div>
+          <a class="btn-vault-teal" href="#selar-link" target="_blank" rel="noopener">Get A–Z Drug Dictionary on Selar (KES 750) &rarr;</a>
         </div>
 
-        <div class="exam-card">
-            <div>
-                <span class="paper-tag">Paper 2 &bull; 120 Marks</span>
-                <h2>Hypertension, Dyslipidemia &amp; Thrombosis</h2>
-                <p><strong>Section A:</strong> 40 Medical Integrated MCQs (40 Mks)<br>
-                <strong>Section B:</strong> 8 Clinical Vignettes (80 Mks)<br>
-Covers vascular resistance, antihypertensives, statins, anticoagulants & antiplatelets.
+        <div class="vault-card gold-accent">
+          <div>
+            <span class="vault-badge badge-gold">Premium Bundle</span>
+            <h3>Complete Pharmacology &amp; Physiology Revision Pack</h3>
+            <p>Get every exam paper, detailed marking scheme, high-yield summary chart, and printable revision guide in one complete bundle.</p>
+          </div>
+          <a class="btn-vault-gold" href="#selar-bundle-link" target="_blank" rel="noopener">Get Master Study Pack &rarr;</a>
+        </div>
 
-Start CardioPharm Paper 2 →
-Paper 3 • 120 Marks
-Acute Coronary Syndromes, Valvular & Congenital Heart
-Section A: 40 Medical Integrated MCQs (40 Mks)
-8 Clinical Vignettes (80 Mks)
-Start CardioPharm Paper 3 →
+        <div class="vault-card gold-accent">
+          <div>
+            <span class="vault-badge badge-gold">1-On-1 Support</span>
+            <h3>Private Tutoring &amp; Custom Exam Papers</h3>
+            <p>Need 1-on-1 pharmacology revision, custom 120-mark mock papers for upcoming CATs/finals, or tailored medical study guides? Request direct support.</p>
+          </div>
+          <a class="btn-vault-gold" href="mailto:?subject=MedPharm%201-on-1%20Tutoring%20%2F%20Custom%20Exam%20Request">Book 1-on-1 or Request More Exams &rarr;</a>
+        </div>
+      </div>
+    </section>
 
-Module 3: General Principles & CAM
-3 Full Papers • 310 Marks
+    <!-- SUGGESTION BAR -->
+    <div id="suggestions" class="suggestion-bar">
+      <div class="suggestion-text">
+        <h4>Drop a Topic or Exam Suggestion</h4>
+        <p>Want a specific system paper (Renal, GI, Endocrine, Respiratory) or drug added next? Let us know.</p>
+      </div>
+      <form class="suggestion-form" onsubmit="sendSuggestion(event)">
+        <input type="text" id="suggestionInput" placeholder="e.g., Renal Pharmacology or Autacoids..." required>
+        <button type="submit">Send &rarr;</button>
+      </form>
+    </div>
 
+  </div><!-- CLOSES .container -->
 
+  <footer>
+    <strong>MedPharm Integrative Exam Bank</strong> &bull; Free Educational Resource for Students Worldwide
+    <div class="footer-links">
+      <a href="#neuropharm">NeuroPharm</a>
+      <a href="#cardiopharm">CardioPharm</a>
+      <a href="#genpharm">General Principles</a>
+      <a href="#chemopharm">Chemotherapy</a>
+      <a href="#premium-vault">Premium Dictionary</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <p>&copy; 2026 MedPharm Integrative Exam Bank. Built for Medical, Nursing &amp; Pharmacy Students Worldwide.</p>
+  </footer>
 
+  <script>
+    function sendSuggestion(e) {
+      e.preventDefault();
+      const input = document.getElementById('suggestionInput');
+      const text = input.value.trim();
+      if (!text) return;
+      const subject = encodeURIComponent("MedPharm Exam Bank Suggestion");
+      const body = encodeURIComponent("Suggested Topic / Exam Paper:\n\n" + text);
+      window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+      input.value = "";
+      alert("Thank you! Your email app will open to send your suggestion.");
+    }
+  </script>
 
-Paper 1 • 110 Marks
-Pharmacokinetics (ADME & Dosing Calculations)
-Section A: 50 Integrated MCQs (50 Mks)
-6 Calculation & Mechanism Essays (60 Mks)
-Start PK Paper (110 Mks) →
-Paper 2 • 110 Marks
-Pharmacodynamics & Receptor Signaling
-Section A: 50 Integrated MCQs (50 Mks)
-6 Quantitative & Clinical Essays (60 Mks)
-Start PD Paper (110 Mks) →
-Paper 3 • 90 Marks
-Complementary & Alternative Medicine (CAM)
-Section A: 40 Integrated MCQs (40 Mks)
-5 Clinical & Herb-Drug Essays (50 Mks)
-Start CAM Paper (90 Mks) →
-
-Module 4: Chemotherapy & Infectious Diseases
-5 Full Papers • 600 Marks
-
-
-
-
-Paper 1 • 120 Marks
-Antibacterial Agents & Resistance Mechanisms
-Section A: 40 Integrated MCQs (40 Mks)
-8 Clinical Essays (80 Mks)
-Start Chemo Paper 1 →
-Paper 2 • 120 Marks
-Antineoplastic & Immunomodulatory Chemotherapy
-Section A: 40 Integrated MCQs (40 Mks)
-8 Clinical Essays (80 Mks)
-Start Chemo Paper 2 →
-Paper 3 • 120 Marks
-Antiviral & Antiretroviral Pharmacology
-Section A: 40 Integrated MCQs (40 Mks)
-8 Clinical Essays (80 Mks)
-Start Chemo Paper 3 →
-Paper 4 • 120 Marks
-Antifungal Pharmacology & Systemic Mycoses
-Section A: 40 Integrated MCQs (40 Mks)
-8 Clinical Essays (80 Mks)
-Start Chemo Paper 4 →
-Paper 5 • 120 Marks
-Antiprotozoal & Anthelmintic Pharmacology
-Section A: 40 Integrated MCQs (40 Mks)
-8 Clinical Essays (80 Mks)
-Start Chemo Paper 5 →
-
-Premium Study Resources
-Accelerate Your Exam Preparation — Download the complete A–Z High-Yield Drug Dictionary or book personalized 1-on-1 medical exam coaching and custom practice papers.
-Instant PDF Download • Selar
-High-Yield Pharmacology Master Reference (A–Z)
-All heavily tested A–Z drugs condensed into a clean, printable landscape reference—covering Drug Class, Mechanism of Action, Clinical Indications, Side Effects, Contraindications, Antidotes & Exam Pearls.
-Get A–Z Drug Dictionary on Selar (KES 750) →
-1-On-1 & Custom Exam Papers
-Private Tutoring & Extra Integrative Exams
-Need 1-on-1 pharmacology revision, custom 120-mark mock papers for upcoming CATs/finals, or tailored medical study guides? Request direct support or extra exam sets.
-Book 1-on-1 or Request More Exams →
-
-Drop a Topic or Exam Suggestion
-Want a specific system paper (Renal, GI, Endocrine, Respiratory) or drug added next? Let us know.
-Send →
-
-MedPharm Integrative Exam Bank
-Free Medical School Integrative Anatomy, Physiology & Pharmacology Examination Resource
-
-NeuroPharm
-CardioPharm
-General Principles
-Chemotherapy
-Premium Dictionary
-About Us
-Privacy Policy
-
-© 2026 MedPharm Integrative Exam Bank. Built for Medical, Nursing & Pharmacy Students Worldwide.
-function sendSuggestion(e) {
-e.preventDefault();
-const input = document.getElementById('suggestionInput');
-const text = input.value.trim();
-if (!text) return;
-const subject = encodeURIComponent("MedPharm Exam Bank Suggestion");
-const body = encodeURIComponent("Suggested Topic / Exam Paper:\n\n" + text);
-window.location.href = "mailto:?subject=" + subject + "&body=" + body;
-input.value = "";
-alert("Thank you! Your email app will open to send your suggestion.");
-}
+</body>
+</html>
