@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <url>
+    <loc>https://github.io</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://github.io</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://github.io</loc>
+    <priority>0.5</priority>
+  </url>
+  <!-- Copy and paste a <url> block like this for each exam paper HTML file you have -->
+  <url>
+    <loc>https://github.io</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>
